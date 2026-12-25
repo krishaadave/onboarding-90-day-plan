@@ -17,6 +17,7 @@ Most onboarding plans cover the first week and stop. A new recruiter is producti
 - Started from the posting corpus: the five duties employers ask for most are sourcing (56%), scheduling (57%), screening (21%), tracker hygiene (28%) and candidate communication (39%). The task list follows those five.
 - Ran the plan as four windows rather than a task dump: days 1-7 learn, 8-30 assist, 31-60 own, 61-90 improve.
 - Broke the windows into twelve weeks, each with an owner and a "done when".
+- Wrote where the manager has to sign off: offer terms, anything promised to a candidate beyond the posting, and any change to a role's requirements after advertising.
 - Wrote what the manager owes the new hire, because most onboarding failures are the manager's side of the contract.
 - Wrote check-in questions for day 7, 30, 60 and 90, a five-question day-30 feedback form, and six measures with day-90 targets.
 
@@ -26,7 +27,7 @@ Most onboarding plans cover the first week and stop. A new recruiter is producti
 | --- | --- | --- |
 | Days 1-7 Learn | Know the roles, systems and people | Can name every open role, its manager and its stage |
 | Days 8-30 Assist | Run the checkable parts of the cycle | Ten screenings reviewed, zero missed interviews, tracker daily |
-| Days 31-60 Own | Own one or two requisitions end to end | Time-to-shortlist, pipeline size, offer acceptance |
+| Days 31-60 Own | Co-own one requisition end to end, manager signs off each stage | Time-to-shortlist, pipeline size, manager sign-off at each gate |
 | Days 61-90 Improve | Fix one thing with data | One measured improvement, written up and adopted |
 
 | Measure | Target at day 90 |
