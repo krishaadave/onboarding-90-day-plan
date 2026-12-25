@@ -63,7 +63,7 @@ class G out
 | File | What it is |
 | --- | --- |
 | `90-day-onboarding-plan.pdf` | The plan at a glance, week by week, manager obligations, check-ins, feedback form, measures |
-| `charts/onboarding-windows.png` | The four-window timeline |
+| `onboarding-windows.png` | The four-window timeline |
 
 ## Limitations
 
