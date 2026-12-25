@@ -6,6 +6,8 @@
 >
 > A week-by-week onboarding plan that runs past week one, with check-ins at day 7, 30, 60 and 90, a day-30 feedback form and six measures that show whether it worked.
 
+> **Data: my own design plus my own test result.** The week-by-week plan, check-ins and measures are my design. The 34% to 46% activation figures come from an A/B test I ran on my own product (100 users per arm), not from public data and not from a client's employees.
+
 ![Four windows across 90 days](onboarding-windows.png)
 
 ## The problem
