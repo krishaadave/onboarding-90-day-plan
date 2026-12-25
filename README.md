@@ -41,6 +41,21 @@ Most onboarding plans cover the first week and stop. A new recruiter is producti
 | Hiring manager satisfaction | 4 of 5 average |
 | Retention at six months | Tracked |
 
+## What breaks this plan
+
+A 90-day plan fails for reasons that are visible early. Each has an earliest signal and a countermeasure that sits inside the plan, not in a retrospective.
+
+| What breaks it | Earliest signal | Countermeasure built into the plan |
+| --- | --- | --- |
+| The manager is unavailable in week 1 | No 30-minute slot with the manager in the first three days | Book the manager's four week-1 slots before the start date, and name a deputy in writing |
+| Too much access, too fast | Week 2 tasks waiting on permissions nobody chased | One access checklist owned by IT, day-2 deadline, missing access raised at the daily check-in |
+| The plan is treated as a reading list | A week's "done when" marked done with no artefact attached | Every week closes on an artefact the manager can open, not a tick |
+| Feedback stops after week 2 | No written note from the manager between the week-2 and week-4 check-ins | A three-line written note after every weekly check-in, kept in one place |
+| The new hire is absorbed into busywork | Requisition ownership slips past week 4 with no written reason | The week-4 gate is a dated decision: hand over the requisition or record why not |
+| No one owns the measures | Day-30 and day-60 numbers missing at the day-90 review | One named owner per measure at kickoff, with the target written before the start |
+
+Every failure on this list is a scheduling or ownership failure, not a capability failure. A plan that only measures the new hire's progress cannot see any of them.
+
 ## How it works
 
 ```mermaid
